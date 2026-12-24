@@ -1,6 +1,6 @@
 {
-  "version": "2.13.7",
-  "download_url": "https://github.com/thepluginworks/tpw-ilungu-club-releases/releases/download/v2.13.7/tpw-ilungu-club-2.13.7.zip",
+  "version": "2.13.8",
+  "download_url": "https://github.com/thepluginworks/tpw-ilungu-club-releases/releases/download/v2.13.8/tpw-ilungu-club-2.13.8.zip",
   "homepage": "https://thepluginworks.com/ilungu-club/",
   "requires": "6.5",
   "requires_php": "8.3",
